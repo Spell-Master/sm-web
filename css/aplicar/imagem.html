@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <title>Imagem</title>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="description" content="Aplicação de imagens do css-default.css" />
+        <meta name="author" content="Omar Pautz (Spell-master)" />
+        <link href="../css-default.css" rel="stylesheet" type="text/css" />
+        <link href="../../lib/prism/prism.css" rel="stylesheet" type="text/css" />
+        <link href="../../javascript/ModalShow/ModalShow.css" rel="stylesheet" type="text/css" />
+        <link href="../../lib/stylesheet/core.css" rel="stylesheet" type="text/css" />
+        <script src="../../lib/prism/prism.js"></script>
+        <script src="../../javascript/ModalShow/ModalShow.js"></script>
+        <script src="../../javascript/jsd/js-default.js"></script>
+        <script src="../../lib/js/mostar-codigo.js"></script>
+        <style>
+            img {
+                height: 100%;
+                max-height: 300px;
+                width: 100%;
+                max-width: 400px;
+                display: block
+            }
+            #resize-img {
+                position: relative;
+                display: inline-block;
+                resize: horizontal;
+                max-width: 100%;
+                overflow: hidden
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <div class="bg-black">
+                <div class="container padding-all">
+                    <h1 class="text-white shadow-text-white">Imagem</h1>
+                </div>
+            </div>
+            <div class="bg-light shadow-box">
+                <div class="container padding-all">
+                    <p>Manipulação de Imagem</p>
+                </div>
+            </div>
+        </header>
+
+        <main class="container padding-all">
+            <section class="section">
+                <h2 class="lighter text-gray">&mdash; Ajuste Automático &mdash;</h2>
+                <div class="padding-tb-prop">
+                    <div class="width-max-600 margin-auto">
+                        <p class="bold">image-auto</p>
+                        <div class="alert-info">
+                            <p>Redimensione o bloco e veja como a imagem se adapta dentro dele.</p>
+                        </div>
+                        <div id="resize-img" class="over-x border-all-max border-black">
+                            <img src="../../lib/img/uracan.jpg" alt="" class="image-auto" />
+                        </div>
+                        <div class="align-center margin-tb">
+                            <button class="btn-default radius-all-min shadow-box" data-code="">CÓDIGO HTML</button>
+                        </div>
+                    </div> 
+                </div>
+            </section>
+
+            <hr />
+            <section class="section">
+                <h2 class="lighter text-gray">&mdash; Proporções de Aspecto &mdash;</h2>
+                <div class="padding-tb-prop">
+                    <div class="row-pad">
+                        <div class="col-half-max">
+                            <div class="row fix">
+                                <div class="col-third">
+                                    <p>Selecione a Proporção:</p>
+                                    <div class="margin-top-max">
+                                        <button data-aspect-btn="aspect-1x1" class="btn-default button-block">aspect-1x1</button>
+                                        <button data-aspect-btn="aspect-3x2" class="btn-default button-block">aspect-3x2</button>
+                                        <button data-aspect-btn="aspect-4x3" class="btn-default button-block">aspect-4x3</button>
+                                        <button data-aspect-btn="aspect-5x4" class="btn-default button-block">aspect-5x4</button>
+                                        <button data-aspect-btn="aspect-9x16" class="btn-default button-block">aspect-9x16</button>
+                                        <button data-aspect-btn="aspect-16x9" class="btn-default button-block">aspect-16x9</button>
+                                        <button data-aspect-btn="aspect-21x9" class="btn-default button-block">aspect-21x9</button>
+                                    </div>
+                                </div>
+                                <div class="col-twothird">
+                                    <p id="aspect-title" class="bold font-max align-center">aspect-1x1</p>
+                                    <div class="card">
+                                        <div class="width-max-300 margin-auto">
+                                            <img id="aspect-img" src="../../lib/img/model.jpg" alt="" class="aspect-1x1" />
+                                        </div>
+                                    </div>
+                                    <div class="align-center margin-tb">
+                                        <button class="btn-default radius-all-min shadow-box" data-code="">CÓDIGO HTML</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-half-max">
+                            <div class="margin-top-max">
+                                <div class="row fix">
+                                    <div class="col-7">
+                                        <div class="width-max-100 margin-auto">
+                                            <img src="../../lib/img/model.jpg" alt="" class="aspect-1x1" />
+                                        </div>
+                                    </div>
+                                    <div class="col-7">
+                                        <div class="width-max-100 margin-auto">
+                                            <img src="../../lib/img/model.jpg" alt="" class="aspect-3x2" />
+                                        </div>
+                                    </div>
+                                    <div class="col-7">
+                                        <div class="width-max-100 margin-auto">
+                                            <img src="../../lib/img/model.jpg" alt="" class="aspect-4x3" />
+                                        </div>
+                                    </div>
+                                    <div class="col-7">
+                                        <div class="width-max-100 margin-auto">
+                                            <img src="../../lib/img/model.jpg" alt="" class="aspect-5x4" />
+                                        </div>
+                                    </div>
+                                    <div class="col-7">
+                                        <div class="width-max-100 margin-auto">
+                                            <img src="../../lib/img/model.jpg" alt="" class="aspect-9x16" />
+                                        </div>
+                                    </div>
+                                    <div class="col-7">
+                                        <div class="width-max-100 margin-auto">
+                                            <img src="../../lib/img/model.jpg" alt="" class="aspect-16x9" />
+                                        </div>
+                                    </div>
+                                    <div class="col-7">
+                                        <div class="width-max-100 margin-auto">
+                                            <img src="../../lib/img/model.jpg" alt="" class="aspect-21x9" />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <hr />
+            <section class="section">
+                <h2 class="lighter text-gray">&mdash; Proporções de Aspecto em blocos &mdash;</h2>
+                <blockquote class="quote">
+                    <p>Os aspectos também podem ser definidos em outros elementos que não sejam imagens.</p>
+                </blockquote>
+                <div class="padding-tb-prop">
+                    <div class="align-center">
+                        <div class="row-pad">
+                            <div class="col-auto">
+                                <p class="bold">aspect-1x1</p>
+                                <div class="aspect-1x1 height-100 width-auto margin-auto bg-black"></div>
+                            </div>
+                            <div class="col-auto">
+                                <p class="bold">aspect-3x2</p>
+                                <div class="aspect-3x2 height-100 width-auto margin-auto bg-dark"></div>
+                            </div>
+                            <div class="col-auto">
+                                <p class="bold">aspect-4x3</p>
+                                <div class="aspect-4x3 height-100 width-auto margin-auto bg-black"></div>
+                            </div>
+                            <div class="col-auto">
+                                <p class="bold">aspect-5x4</p>
+                                <div class="aspect-5x4 height-100 width-auto margin-auto bg-black"></div>
+                            </div>
+                            <div class="col-auto">
+                                <p class="bold">aspect-9x16</p>
+                                <div class="aspect-9x16 height-100 width-auto margin-auto bg-dark"></div>
+                            </div>
+                            <div class="col-auto">
+                                <p class="bold">aspect-16x9</p>
+                                <div class="aspect-16x9 height-100 width-auto margin-auto bg-black"></div>
+                            </div>
+                            <div class="col-auto">
+                                <p class="bold">aspect-21x9</p>
+                                <div class="aspect-21x9 height-100 width-auto margin-auto bg-dark"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <hr />
+            <section class="section">
+                <h2 class="lighter text-gray">&mdash; Ajuste de Objeto &mdash;</h2>
+                <div class="padding-tb-prop">
+                    <div class="row-pad">
+                        <div class="col-half-max">
+                            <div class="row fix">
+                                <div class="col-third">
+                                    <p>Selecione o Ajuste:</p>
+                                    <div class="margin-top-max">
+                                        <button data-fit-btn="fit-contain" class="btn-default button-block">fit-contain</button>
+                                        <button data-fit-btn="fit-cover" class="btn-default button-block">fit-cover</button>
+                                        <button data-fit-btn="fit-fill" class="btn-default button-block">fit-fill</button>
+                                        <button data-fit-btn="fit-down" class="btn-default button-block">fit-down</button>
+                                        <button data-fit-btn="fit-center" class="btn-default button-block">fit-center</button>
+                                    </div>
+                                </div>
+                                <div class="col-twothird">
+                                    <p id="fit-title" class="bold font-max align-center">fit-contain</p>
+                                    <div class="card">
+                                        <img id="fit-img" src="../../lib/img/model.jpg" alt="" class="fit-contain image-auto margin-auto" />
+                                    </div>
+                                    <div class="align-center margin-tb">
+                                        <button class="btn-default radius-all-min shadow-box" data-code="">CÓDIGO HTML</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-half-max">
+                            <div class="margin-top-max">
+                                <div class="row fix">
+                                    <div class="col-5">
+                                        <img src="../../lib/img/model.jpg" alt="" class="fit-contain width-100 height margin-auto" />
+                                    </div>
+                                    <div class="col-5">
+                                        <img src="../../lib/img/model.jpg" alt="" class="fit-cover width-100 height margin-auto" />
+                                    </div>
+                                    <div class="col-5">
+                                        <img src="../../lib/img/model.jpg" alt="" class="fit-fill width-100 height margin-auto" />
+                                    </div>
+                                    <div class="col-5">
+                                        <img src="../../lib/img/model.jpg" alt="" class="fit-down width-100 height margin-auto" />
+                                    </div>
+                                    <div class="col-5">
+                                        <img src="../../lib/img/model.jpg" alt="" class="fit-center width-100 height margin-auto" />
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="section bg-black">
+            <div class="container centralize">
+                <div class="align-center text-light font-min">
+                    <p>Aplicação das propriedade com <span class="italic bold">css-default.css</span></p>
+                    <a href="https://github.com/Spell-Master/sm-web/"
+                       target="_blank"
+                       class="href-light"
+                       title="Abre uma nova aba do navegador indo até o repositório no git-hub">
+                        https:&sol;&sol;github.com&sol;Spell-Master&sol;sm-web&sol;</a>
+                </div>
+            </div>
+        </footer>
+
+        <aside aria-hidden="true">
+            <div class="modal" id="show-code">
+                <div class="modal-box">
+                    <div class="modal-header">Código Fonte</div>
+                    <div class="modal-content">
+                        <pre><code class="language-html"></code></pre>
+                    </div>
+                </div>
+            </div>
+        </aside>
+
+        <script>
+            var aspectTitle = jsd('#aspect-title'), aspectImg = jsd('#aspect-img'), aspectData = '';
+            jsd('[data-aspect-btn]').click(function (e) {
+                aspectData = e.target.dataset.aspectBtn;
+                aspectTitle.text(aspectData);
+                aspectImg.className(aspectData);
+            });
+
+            var fitTitle = jsd('#fit-title'), fitImg = jsd('#fit-img'), fitData = '';
+            jsd('[data-fit-btn]').click(function (e) {
+                fitData = e.target.dataset.fitBtn;
+                fitTitle.text(fitData);
+                fitImg.className(fitData + ' image-auto margin-auto');
+            });
+
+            showCode.init();
+        </script>
+    </body>
+</html>

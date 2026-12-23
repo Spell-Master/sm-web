@@ -1,0 +1,42 @@
+/* 
+    Created on : 25/07/2022, 00:58:53
+    Author     : Spell Master
+*/
+@font-face {font-family: 'roboto'; src: url('../font/roboto.ttf')}
+
+html {
+    -webkit-tap-highlight-color: transparent
+}
+body {
+    font-family: 'roboto'
+}
+
+main > section.section:first-child {
+    padding-top: 5dvh !important
+}
+
+.spinner {animation:effect-spin 4s infinite linear}
+.rotate {animation:effect-spin .5s}
+.spinner-off {animation:effect-spin-off .5s infinite linear}
+.rotate-off {animation:effect-spin-off .5s}
+.turn {animation:effect-turn .5s}
+.turn-off {animation:effect-turn-off .5s}
+.flip,
+.flip-off {transform-style:preserve-3d}
+.flip {animation:effect-flip .5s}
+.flip-off {animation:effect-flip-off .5s; transform-origin:100%}
+.zoom-in {animation:effect-zoom-in .6s}
+.zoom-out {animation:effect-zoom-out .6s}
+.fade-in {animation:effect-fade-in .5s}
+.fade-out {animation:effect-fade-out .5s}
+
+@keyframes effect-spin {from {transform:rotate(0deg)} to {transform:rotate(360deg)}}
+@keyframes effect-spin-off {from {transform:rotate(360deg)} to {transform:rotate(0deg)}}
+@keyframes effect-turn {from {transform:rotate(0deg)} to {transform:rotate(180deg)}}
+@keyframes effect-turn-off {from {transform:rotate(180deg)} to {transform:rotate(0deg)}}
+@keyframes effect-flip {from {transform:rotate(0deg)} to {transform:rotateY(180deg)}}
+@keyframes effect-flip-off {from {transform:rotate(0deg)} to {transform:rotateX(-180deg)}}
+@keyframes effect-zoom-in {from {transform:scale(0)} to {transform:scale(1)}}
+@keyframes effect-zoom-out {from {transform:scale(1)} to {transform:scale(0)}}
+@keyframes effect-fade-in {from {opacity:0} to {opacity:1}}
+@keyframes effect-fade-out {from {opacity:1} to {opacity:0}}
